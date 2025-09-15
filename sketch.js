@@ -32,7 +32,7 @@ function setup() {
     playerSprite.addAni('jumping', 'assets/jumping.png');
     playerSprite.width = 20;
     playerSprite.height = 20;
-    playerSprite.debug =true;
+    playerSprite.debug = false;
     playerSprite.scale = 4;
     playerSprite.x = 900;
     //playerSprite.gravityScale = 0.5;
@@ -254,3 +254,4 @@ if (playerSprite.collides(villano)) {
        obstacles[2].x = -1000;
    }
 }
+
